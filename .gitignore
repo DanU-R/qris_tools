@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.png
+*.jpg
+*.jpeg
+!qris_merchant.jpg
+.project
+.pydevproject
+.settings/
